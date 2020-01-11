@@ -1,25 +1,28 @@
 ## Features
 
-### Operator Interface
+### Drive Train
 
-- [ ] `High` The operator can change the "front" of the robot by pressing a button
+- [ ] `High` The operator can control the drive train to move the robot
+- [ ] `Medium` The operator can change the "front" of the robot by pressing a button
   - The driver station UI should indicate which is currently the front
   - Pushing forward on the drive stick should drive the robot in the direction which is currently the "front"
 - [ ] `Medium` The operator can slow the robot drive train down by holding down a button
-- [ ] `Low` Support multiple controllers
-
-### Drive Train
-
-TBD
 
 ### Shooter
 
-TBD
+- [ ] `High` The operator can trigger shooting a ball
+- [ ] `High` Software controls moving (up to 4) balls up a single belt to the shooter
 
 ### Wheel of Fortune
 
-TBD
+- [ ] `High` The operator can start and stop the motor to turn the wheel
+- [ ] `Low` Software to track wheel position
 
 ### Autonomous Mode
 
-TBD
+- [ ] `High` Use [Limelight](https://limelightvision.io/) to identify target
+- [ ] `High` Develop autonomous mode to shoot loaded balls at target
+
+### Operator Interface
+
+- [ ] `Low` Support multiple controllers
