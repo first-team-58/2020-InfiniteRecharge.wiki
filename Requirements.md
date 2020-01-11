@@ -11,7 +11,7 @@
 ### Shooter
 
 - [ ] `High` The operator can trigger shooting a ball
-- [ ] `High` Software controls moving (up to 4) balls up a single belt to the shooter
+- [ ] `High` Software controls moving (up to 4) balls up a single belt to the shooter; indexing one ball at a time
 
 ### Wheel of Fortune
 
