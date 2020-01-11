@@ -34,4 +34,4 @@
 
 ## Control System
 
-TBD
+TBD - electrical wiring, sensors, drives, etc.
