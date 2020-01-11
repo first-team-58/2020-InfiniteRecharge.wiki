@@ -6,7 +6,7 @@
 - [ ] `Medium` The operator can change the "front" of the robot by pressing a button
   - The driver station UI should indicate which is currently the front
   - Pushing forward on the drive stick should drive the robot in the direction which is currently the "front"
-- [ ] `Medium` The operator can slow the robot drive train down by holding down a button
+- [ ] `Low` The operator can slow the robot drive train down by holding down a button
 
 ### Shooter
 
@@ -17,6 +17,11 @@
 
 - [ ] `High` The operator can start and stop the motor to turn the wheel
 - [ ] `Low` Software to track wheel position
+
+### Climber
+
+- [ ] `High` The operator can trigger the climber action
+- [ ] `High` The software will extend the hook and then lift the robot
 
 ### Autonomous Mode
 
